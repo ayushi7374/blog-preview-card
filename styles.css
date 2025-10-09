@@ -1,0 +1,78 @@
+:root {
+  --primary-bg-color: hsl(47, 88%, 63%);
+  --text-color-dark: hsl(0, 0%, 7%);
+  --text-color-light: hsl(0, 0%, 42%);
+}
+body {
+  background-color: var(--primary-bg-color);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-family: "Figtree";
+  cursor: pointer;
+}
+.card-layout {
+  background-color: hsl(0, 0%, 100%);
+  border-radius: 20px;
+  border-style: solid;
+  border-width: 1px;
+  box-shadow: 8px 8px black;
+  padding: 24px;
+  max-width: 396px;
+}
+
+.blog-image {
+  border-radius: 10px;
+}
+.learning-heading {
+  display: inline-block;
+  padding: 4px 12px;
+  background-color: var(--primary-bg-color);
+  border-radius: 4px;
+  text-align: center;
+  font-size: 14px;
+  font-weight: bolder;
+  color: var(--text-color-dark);
+  line-height: 150%;
+  margin-top: 12px;
+}
+.publish-date {
+  color: var(--text-color-dark);
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 150%;
+}
+.title {
+  color: var(--text-color-dark);
+  font-size: 24px;
+  line-height: 150%;
+  font-weight: bolder;
+  transition: color;
+}
+.title:hover {
+  color: var(--primary-bg-color);
+}
+.description {
+  color: var(--text-color-light);
+  font-size: 16px;
+  line-height: 150%;
+  font-weight: 500;
+}
+.author-display {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  column-gap: 12px;
+  margin-top: 12px;
+}
+.author-display > img {
+  width: 32px;
+  height: 32px;
+}
+.author-display > p {
+  color: var(--text-color-dark);
+  font-size: 14px;
+  line-height: 150%;
+  font-weight: bolder;
+}
