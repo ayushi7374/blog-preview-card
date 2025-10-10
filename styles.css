@@ -19,7 +19,7 @@ body {
   border-width: 1px;
   box-shadow: 8px 8px black;
   padding: 24px;
-  max-width: 396px;
+  max-width: fit-content;
 }
 
 .blog-image {
@@ -75,4 +75,33 @@ body {
   font-size: 14px;
   line-height: 150%;
   font-weight: bolder;
+}
+@media screen and (min-width: 414px) {
+  .learning-heading {
+    font-size: 14px;
+  }
+  .title {
+    font-size: 20px;
+  }
+  .description {
+    font-size: 16px;
+  }
+  .card-layout {
+    width: 327px;
+    margin-right: 10px;
+  }
+}
+@media screen and (min-widh: 375px) {
+  .card-layout {
+    margin: 10px;
+  }
+  .learning-heading {
+    font-size: 10px;
+  }
+  .title {
+    font-size: 16px;
+  }
+  .description {
+    font-size: 14px;
+  }
 }
