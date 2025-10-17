@@ -24,6 +24,7 @@ body {
 
 .blog-image {
   border-radius: 10px;
+  width: 100%;
 }
 .learning-heading {
   display: inline-block;
